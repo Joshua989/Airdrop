@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Research & Airdrop Hunting Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #7e22ce 100%);
+        }
+        .section-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+        .project-step {
+            counter-increment: step-counter;
+            margin-bottom: 1.5rem;
+        }
+        .project-step:before {
+            content: counter(step-counter);
+            background-color: #4f46e5;
+            color: white;
+            font-weight: bold;
+            border-radius: 50%;
+            width: 2rem;
+            height: 2rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 0.75rem;
+        }
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 0.75rem;
+        }
+        .checklist-item i {
+            color: #10b981;
+            margin-right: 0.75rem;
+            margin-top: 0.25rem;
+        }
+        .step-container {
+            background: white;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .step-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            background-color: #4f46e5;
+            color: white;
+            border-radius: 50%;
+            font-weight: bold;
+            margin-right: 0.75rem;
+        }
+        .tool-tag {
+            display: inline-block;
+            background-color: #e0e7ff;
+            color: #3730a3;
+            padding: 0.25rem 0.75rem;
+            border-radius: 1rem;
+            font-size: 0.875rem;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .warning-note {
+            background-color: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 0.5rem 0.5rem 0;
+        }
+        .info-note {
+            background-color: #dbeafe;
+            border-left: 4px solid #3b82f6;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 0.5rem 0.5rem 0;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Header Section -->
+    <header class="gradient-bg text-white py-16 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Complete Crypto Research & Airdrop Hunting Guide</h1>
+            <p class="text-xl mb-8 max-w-3xl">A comprehensive step-by-step guide to navigating web3 through research and strategic airdrop participation</p>
+            <div class="flex flex-wrap gap-4">
+                <span class="bg-blue-500 bg-opacity-50 px-3 py-1 rounded-full text-sm">Updated: October 21, 2025</span>
+                <span class="bg-purple-500 bg-opacity-50 px-3 py-1 rounded-full text-sm">Educational Focus</span>
+                <span class="bg-green-500 bg-opacity-50 px-3 py-1 rounded-full text-sm">Step-by-Step Practical Guide</span>
+                <span class="bg-yellow-500 bg-opacity-50 px-3 py-1 rounded-full text-sm">Beginner to Advanced</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto max-w-6xl py-12 px-4">
+        <!-- Introduction -->
+        <section class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 section-card">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">Introduction</h2>
+                <p class="mb-4">This comprehensive guide provides detailed, step-by-step instructions for both crypto research and airdrop hunting. Unlike other resources that offer generic advice, this guide breaks down each process into actionable steps with specific tools, techniques, and real-world examples.</p>
+                <p class="mb-4">Whether you're a complete beginner or an experienced crypto enthusiast, you'll find practical strategies that you can implement immediately. We've included detailed checklists, tool recommendations, and troubleshooting advice to maximize your success while minimizing risks.</p>
+                <p>This guide emphasizes a methodical approach that combines analytical research with hands-on participation, creating a sustainable strategy for navigating the web3 ecosystem. The enhanced sections provide deeper insights into both the "how" and "why" of each strategy.</p>
+            </div>
+        </section>
+
+        <!-- Table of Contents -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Table of Contents</h2>
+            <div class="bg-white rounded-xl shadow-md p-6 section-card">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-3 text-gray-800">Crypto Research</h3>
+                        <ul class="list-disc pl-5 space-y-2 text-gray-600">
+                            <li>Step-by-Step Research Methodology</li>
+                            <li>Comprehensive Project Analysis Framework</li>
+                            <li>Advanced Tokenomics Evaluation</li>
+                            <li>Team & Community Assessment</li>
+                            <li>Risk Analysis & Mitigation</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-3 text-gray-800">Airdrop Hunting</h3>
+                        <ul class="list-disc pl-5 space-y-2 text-gray-600">
+                            <li>Complete Setup & Security Guide</li>
+                            <li>Airdrop Discovery & Evaluation</li>
+                            <li>Participation Strategy & Optimization</li>
+                            <li>Wallet Management & Tracking</li>
+                            <li>Claiming & Post-Airdrop Strategy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Crypto Research Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Complete Crypto Research Methodology</h2>
+            
+            <div class="step-container">
+                <h3 class="text-xl font-semibold mb-4 flex items-center">
+                    <span class="step-number">1</span>
+                    Project Discovery & Initial Screening
+                </h3>
+                <p class="mb-4">Begin with a systematic approach to finding promising projects before they become mainstream.</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Discovery Sources:</h4>
+                    <div class="flex flex-wrap">
+                        <span class="tool-tag">CoinGecko Emerging Coins</span>
+                        <span class="tool-tag">CoinMarketCap New Listings</span>
+                        <span class="tool-tag">DeFiLlama Protocols</span>
+                        <span class="tool-tag">Crypto Twitter Influencers</span>
+                        <span class="tool-tag">Reddit r/CryptoCurrency</span>
+                        <span class="tool-tag">Discord Alpha Groups</span>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Step-by-Step Process:</h4>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Set up tracking:</span> Create a spreadsheet with columns for project name, category, market cap, launch date, and initial score.
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Daily monitoring:</span> Spend 15 minutes daily scanning new listings on CoinGecko and CoinMarketCap. Look for projects with unusual volume spikes.
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Follow key accounts:</span> Identify 5-10 credible crypto researchers on Twitter and set up notifications for their posts.
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Join communities:</span> Participate in Discord and Telegram groups focused on early-stage projects.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="info-note">
+                    <p><strong>Pro Tip:</strong> Focus on projects solving real problems rather than those with excessive marketing hype. Look for teams with technical backgrounds rather than just business backgrounds.</p>
+                </div>
+            </div>
+            
+            <div class="step-container">
+                <h3 class="text-xl font-semibold mb-4 flex items-center">
+                    <span class="step-number">2</span>
+                    Deep Dive Fundamental Analysis
+                </h3>
+                <p class="mb-4">Once you've identified potential projects, conduct a thorough fundamental analysis.</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Analysis Framework:</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <h5 class="font-medium mb-2">Technology Assessment</h5>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Read the whitepaper thoroughly</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Review GitHub activity and commits</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Assess technical innovation vs competitors</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Check audit reports from firms like CertiK</div>
+                            </div>
+                        </div>
+                        <div>
+                            <h5 class="font-medium mb-2">Team Evaluation</h5>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Verify team members' LinkedIn profiles</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Check for previous project experience</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Assess technical vs business team balance</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Look for advisory board credibility</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Practical Implementation:</h4>
+                    <p class="mb-2">Create a standardized evaluation template with the following sections:</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Problem/Solution Fit:</strong> Does the project solve a real problem better than alternatives?</li>
+                        <li><strong>Technology Differentiation:</strong> What makes their technology unique or superior?</li>
+                        <li><strong>Team Credibility:</strong> Does the team have relevant experience and track record?</li>
+                        <li><strong>Market Opportunity:</strong> What's the total addressable market and growth potential?</li>
+                        <li><strong>Competitive Landscape:</strong> Who are the main competitors and what's the project's advantage?</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="step-container">
+                <h3 class="text-xl font-semibold mb-4 flex items-center">
+                    <span class="step-number">3</span>
+                    Tokenomics Deep Dive
+                </h3>
+                <p class="mb-4">Tokenomics is crucial for understanding a project's economic sustainability and potential value appreciation.</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Tokenomics Evaluation Checklist:</h4>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Supply Analysis:</span> Examine total supply, circulating supply, max supply, and emission schedule
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Distribution:</span> Analyze token allocation to team, investors, community, treasury
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Utility:</span> Assess token use cases (governance, fees, staking, etc.)
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Value Accrual:</span> Determine how value flows to token holders
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Inflation/Deflation:</span> Analyze token emission vs burning mechanisms
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Step-by-Step Tokenomics Analysis:</h4>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li>Find the official tokenomics documentation on the project's website or whitepaper</li>
+                        <li>Create a spreadsheet breaking down the token allocation percentages</li>
+                        <li>Identify vesting schedules for team and investor tokens (look for long lockups)</li>
+                        <li>Analyze the inflation rate and how it changes over time</li>
+                        <li>Evaluate the token utility beyond just speculation</li>
+                        <li>Compare with similar projects to identify strengths and weaknesses</li>
+                    </ol>
+                </div>
+                
+                <div class="warning-note">
+                    <p><strong>Red Flags in Tokenomics:</strong> Avoid projects with excessive allocation to team and investors (over 40% combined), very short vesting periods (less than 1 year), or unclear token utility.</p>
+                </div>
+            </div>
+            
+            <div class="step-container">
+                <h3 class="text-xl font-semibold mb-4 flex items-center">
+                    <span class="step-number">4</span>
+                    Community & Ecosystem Assessment
+                </h3>
+                <p class="mb-4">A strong community and ecosystem are indicators of long-term project viability.</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Community Evaluation Metrics:</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div>
+                            <h5 class="font-medium mb-2">Quantitative Metrics</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Twitter followers growth rate</li>
+                                <li>Discord/Telegram member count</li>
+                                <li>Daily active users in community</li>
+                                <li>GitHub stars and forks</li>
+                                <li>Protocol revenue and usage</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-medium mb-2">Qualitative Metrics</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Community engagement quality</li>
+                                <li>Developer activity and responsiveness</li>
+                                <li>Educational content availability</li>
+                                <li>Partnership announcements</li>
+                                <li>Community initiatives</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-medium mb-2">Ecosystem Metrics</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Number of integrations</li>
+                                <li>TVL (Total Value Locked)</li>
+                                <li>Transaction volume</li>
+                                <li>Unique wallet addresses</li>
+                                <li>Cross-chain presence</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Practical Assessment Steps:</h4>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li>Join the project's Discord and Telegram groups - observe conversations for 3-7 days</li>
+                        <li>Check if developers are active in answering technical questions</li>
+                        <li>Look for community-led initiatives like translation groups or educational content</li>
+                        <li>Analyze the ratio of community members to active participants</li>
+                        <li>Check if the project has been featured in reputable crypto media</li>
+                        <li>Verify partnerships through official announcements from both parties</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Airdrop Hunting Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Complete Airdrop Hunting Guide</h2>
+            
+            <div class="step-container">
+                <h3 class="text-xl font-semibold mb-4 flex items-center">
+                    <span class="step-number">1</span>
+                    Setup & Security Foundation
+                </h3>
+                <p class="mb-4">Proper setup and security are non-negotiable for successful and safe airdrop hunting.</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Essential Security Practices:</h4>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Dedicated Wallets:</span> Create separate wallets for airdrop hunting vs main holdings
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Hardware Wallet:</span> Use a Ledger or Trezor for significant holdings
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Bookmark Sites:</span> Always bookmark legitimate sites to avoid phishing
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Never Share Seeds:</span> Legitimate airdrops never require your seed phrase
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Use Burner Wallets:</span> Consider using disposable wallets for high-risk interactions
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Step-by-Step Wallet Setup:</h4>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li>Install MetaMask browser extension and create a new wallet</li>
+                        <li>Set up additional wallets for different chains (Phantom for Solana, etc.)</li>
+                        <li>Fund your wallets with minimal amounts for transaction fees</li>
+                        <li>Create a spreadsheet to track wallet addresses and private keys (stored securely)</li>
+                        <li>Set up wallet tracking on DeBank or Zapper to monitor all assets in one place</li>
+                        <li>Enable transaction signing confirmations for all transactions</li>
+                    </ol>
+                </div>
+                
+                <div class="warning-note">
+                    <p><strong>Security Warning:</strong> Never connect your main wallet to unknown dApps. Use separate wallets with minimal funds for airdrop hunting activities. Regularly check token approvals using tools like Revoke.cash.</p>
+                </div>
+            </div>
+            
+            <div class="step-container">
+                <h3 class="text-xl font-semibold mb-4 flex items-center">
+                    <span class="step-number">2</span>
+                    Airdrop Discovery & Evaluation
+                </h3>
+                <p class="mb-4">Finding legitimate airdrop opportunities requires a systematic approach.</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Airdrop Discovery Sources:</h4>
+                    <div class="flex flex-wrap">
+                        <span class="tool-tag">Airdrops.io</span>
+                        <span class="tool-tag">CoinMarketCap Airdrops</span>
+                        <span class="tool-tag">DeFiLlama Airdrops</span>
+                        <span class="tool-tag">CryptoRank Airdrops</span>
+                        <span class="tool-tag">Airdrop Alert</span>
+                        <span class="tool-tag">Official Project Twitter</span>
+                        <span class="tool-tag">Project Discord</span>
+                        <span class="tool-tag">Airdrop Aggregator Bots</span>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Airdrop Evaluation Framework:</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <h5 class="font-medium mb-2">Legitimacy Check</h5>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Verify official project links</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Check if project has real product</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Research team background</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Look for audit reports</div>
+                            </div>
+                        </div>
+                        <div>
+                            <h5 class="font-medium mb-2">Potential Value Assessment</h5>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Analyze token allocation %</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Check project funding & backers</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Evaluate market category size</div>
+                            </div>
+                            <div class="checklist-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>Compare with similar airdrops</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Step-by-Step Evaluation Process:</h4>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li>When you find an airdrop, first verify the official project website and social media</li>
+                        <li>Check if the project has a working product or prototype</li>
+                        <li>Research the team members on LinkedIn and their previous experience</li>
+                        <li>Look for venture capital backing or known investors</li>
+                        <li>Analyze the tokenomics and what percentage is allocated to the airdrop</li>
+                        <li>Check if the project has been audited by reputable firms</li>
+                        <li>Search for community discussions about the airdrop to identify potential issues</li>
+                        <li>Estimate the time investment required vs potential reward</li>
+                    </ol>
+                </div>
+            </div>
+            
+            <div class="step-container">
+                <h3 class="text-xl font-semibold mb-4 flex items-center">
+                    <span class="step-number">3</span>
+                    Participation Strategy & Optimization
+                </h3>
+                <p class="mb-4">Maximize your airdrop rewards through strategic participation.</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Airdrop Participation Types:</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <h5 class="font-medium mb-2">Retroactive Airdrops</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Reward past users of a protocol</li>
+                                <li>Examples: UNI, ARB, APT</li>
+                                <li>Strategy: Use protocols before token launch</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-medium mb-2">Points Systems</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Accumulate points for future rewards</li>
+                                <li>Examples: EigenLayer, Blur, friend.tech</li>
+                                <li>Strategy: Maximize point accumulation</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-medium mb-2">Bounty Airdrops</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Complete specific tasks for rewards</li>
+                                <li>Examples: Social media tasks, referrals</li>
+                                <li>Strategy: Focus on high-value tasks</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-medium mb-2">Holder Airdrops</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Reward holders of specific NFTs/tokens</li>
+                                <li>Examples: BAYC, Pudgy Penguins</li>
+                                <li>Strategy: Strategic NFT/token acquisition</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Optimization Strategies:</h4>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Volume & Frequency:</span> For DeFi protocols, focus on both transaction volume and frequency
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Diversity of Interactions:</span> Use multiple features of a protocol rather than just one
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Consistency:</span> Regular interactions over time often score higher than one-time large transactions
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Early Participation:</span> Being an early user typically results in higher rewards
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Community Engagement:</span> Active participation in governance and community can boost rewards
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Step-by-Step Participation Process:</h4>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li>Research the airdrop criteria - understand exactly what actions are rewarded</li>
+                        <li>Create a plan to meet these criteria efficiently</li>
+                        <li>Set up tracking for your activities (spreadsheet or dedicated tool)</li>
+                        <li>Execute your plan while staying within your risk tolerance</li>
+                        <li>Document all interactions with transaction hashes</li>
+                        <li>Monitor for any changes to airdrop criteria</li>
+                        <li>Prepare for the claim process when the airdrop is announced</li>
+                    </ol>
+                </div>
+            </div>
+            
+            <div class="step-container">
+                <h3 class="text-xl font-semibold mb-4 flex items-center">
+                    <span class="step-number">4</span>
+                    Wallet Management & Tracking
+                </h3>
+                <p class="mb-4">Proper organization is crucial for managing multiple airdrop campaigns.</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Wallet Organization Strategy:</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div>
+                            <h5 class="font-medium mb-2">Primary Wallets</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Main holding wallet (hardware)</li>
+                                <li>DeFi interaction wallet</li>
+                                <li>Airdrop-specific wallet</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-medium mb-2">Chain-Specific Wallets</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Ethereum & L2s wallet</li>
+                                <li>Solana wallet</li>
+                                <li>Cosmos ecosystem wallet</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-medium mb-2">Special Purpose Wallets</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>High-risk dApp wallet</li>
+                                <li>Testing/new project wallet</li>
+                                <li>NFT-specific wallet</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Tracking Tools & Methods:</h4>
+                    <div class="flex flex-wrap">
+                        <span class="tool-tag">Spreadsheet (Google Sheets/Excel)</span>
+                        <span class="tool-tag">Airdrop Tracking Templates</span>
+                        <span class="tool-tag">DeBank Portfolio</span>
+                        <span class="tool-tag">Zapper.fi</span>
+                        <span class="tool-tag">ApeBoard</span>
+                        <span class="tool-tag">Custom Notion Database</span>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Step-by-Step Tracking Setup:</h4>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li>Create a master spreadsheet with the following columns: Project Name, Wallet Used, Date Started, Actions Completed, Expected Reward, Status, Claim Date, Actual Reward</li>
+                        <li>Set up portfolio tracking on DeBank or similar service for all your wallets</li>
+                        <li>Create calendar reminders for important airdrop deadlines</li>
+                        <li>Set up transaction alerts for your wallets</li>
+                        <li>Regularly update your tracking system (weekly recommended)</li>
+                        <li>Back up your tracking data regularly</li>
+                    </ol>
+                </div>
+                
+                <div class="info-note">
+                    <p><strong>Pro Tip:</strong> Use wallet abstraction tools like Argent or Safe for better security and transaction management. Consider using a separate browser profile specifically for airdrop hunting to reduce phishing risks.</p>
+                </div>
+            </div>
+            
+            <div class="step-container">
+                <h3 class="text-xl font-semibold mb-4 flex items-center">
+                    <span class="step-number">5</span>
+                    Claiming & Post-Airdrop Strategy
+                </h3>
+                <p class="mb-4">Successfully claiming airdrops and managing the rewards requires careful planning.</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Claiming Process:</h4>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Monitor Announcements:</span> Follow official channels for claim details
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Verify Claim Site:</span> Always double-check you're on the official claim portal
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Check Eligibility:</span> Use eligibility checkers if available
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Gas Optimization:</span> Claim during low network congestion periods
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Tax Documentation:</span> Record claim details for tax purposes
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Post-Airdrop Strategy Options:</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <h5 class="font-medium mb-2">Immediate Actions</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Transfer to secure wallet</li>
+                                <li>Take partial profits (25-50%)</li>
+                                <li>Research token utility</li>
+                                <li>Check vesting schedule</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-medium mb-2">Long-term Strategy</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Evaluate holding vs selling</li>
+                                <li>Consider staking options</li>
+                                <li>Monitor project development</li>
+                                <li>Set price alerts</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">Step-by-Step Claiming & Management:</h4>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li>When an airdrop is announced, verify the official claim website through multiple sources</li>
+                        <li>Check your eligibility using any available tools</li>
+                        <li>Calculate the gas costs vs potential reward value</li>
+                        <li>Claim during low gas periods if possible</li>
+                        <li>Immediately transfer claimed tokens to your secure wallet</li>
+                        <li>Decide on your profit-taking strategy (consider taking 25-50% immediately)</li>
+                        <li>Research if there are staking or other utility options for the token</li>
+                        <li>Update your tracking spreadsheet with claim details and actual rewards</li>
+                        <li>Monitor the token price and project developments for your remaining holdings</li>
+                    </ol>
+                </div>
+                
+                <div class="warning-note">
+                    <p><strong>Important:</strong> Be aware of tax implications. In many jurisdictions, airdrops are considered taxable income at their fair market value at the time of receipt. Keep detailed records of all airdrop claims.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advanced Strategies Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Advanced Strategies & Optimization</h2>
+            
+            <div class="bg-white rounded-xl shadow-md p-6 section-card">
+                <h3 class="text-2xl font-semibold mb-4">Multi-Chain Strategy</h3>
+                <p class="mb-4">Diversifying across multiple blockchain ecosystems increases your airdrop opportunities.</p>
+                
+                <div class="mb-6">
+                    <h4 class="text-xl font-semibold mb-3">Key Ecosystems to Monitor:</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h5 class="font-bold mb-2">Ethereum & L2s</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Arbitrum</li>
+                                <li>Optimism</li>
+                                <li>Base</li>
+                                <li>zkSync</li>
+                                <li>Starknet</li>
+                            </ul>
+                        </div>
+                        <div class="bg-green-50 p-4 rounded-lg">
+                            <h5 class="font-bold mb-2">Solana Ecosystem</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Jupiter</li>
+                                <li>Drift</li>
+                                <li>MarginFi</li>
+                                <li>Kamino</li>
+                                <li>Tensor</li>
+                            </ul>
+                        </div>
+                        <div class="bg-purple-50 p-4 rounded-lg">
+                            <h5 class="font-bold mb-2">Cosmos Ecosystem</h5>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Osmosis</li>
+                                <li>Celestia</li>
+                                <li>dYdX</li>
+                                <li>Injective</li>
+                                <li>Sei</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3 class="text-2xl font-semibold mb-4">Sybil Prevention & Optimization</h3>
+                <p class="mb-4">While using multiple wallets (Sybil attacks) can increase rewards, projects are getting better at detecting and penalizing this behavior.</p>
+                
+                <div class="mb-4">
+                    <h4 class="text-xl font-semibold mb-3">Legitimate Multi-Wallet Strategies:</h4>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Household Members:</span> Legitimately involve family members (with their knowledge)
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Different Use Cases:</span> Use separate wallets for different types of activities
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Security Partitioning:</span> Separate wallets for different risk levels
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="warning-note">
+                    <p><strong>Ethical Consideration:</strong> While technically possible to use many wallets, this violates most projects' terms of service. Projects are increasingly implementing sophisticated Sybil detection, and being identified can result in disqualification from all rewards.</p>
+                </div>
+                
+                <h3 class="text-2xl font-semibold mb-4">Gas Optimization Techniques</h3>
+                <p class="mb-4">Managing transaction costs is crucial for profitable airdrop hunting.</p>
+                
+                <div class="mb-4">
+                    <h4 class="text-xl font-semibold mb-3">Gas Saving Strategies:</h4>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Batch Transactions:</span> Use tools that allow multiple actions in one transaction
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Timing:</span> Execute transactions during low network congestion (weekends, late nights UTC)
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">L2 Focus:</span> Prioritize airdrops on Layer 2 networks with lower fees
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <span class="font-medium">Gas Tokens:</span> Use gas optimization tokens where available
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hands-On Projects -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Hands-On Projects for Students</h2>
+            <p class="mb-6 text-lg">Each project includes clear objectives, steps, and submission guidelines as a written document (e.g., a 5-10 page report in PDF or Word format). Focus on genuine engagement to avoid scams, and use free tools where possible.</p>
+            
+            <div class="space-y-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden section-card">
+                    <div class="gradient-bg text-white p-6">
+                        <h3 class="text-2xl font-bold">Project 1: Crypto Project Research Analysis</h3>
+                        <p class="text-blue-100 mt-2">Develop skills in fundamental analysis by evaluating a real crypto project.</p>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-6">
+                            <h4 class="text-xl font-semibold mb-3 text-gray-800">Steps:</h4>
+                            <ol class="list-none pl-0 space-y-4">
+                                <li class="project-step pl-0">Select a project from CoinMarketCap or CoinGecko (e.g., a new DeFi protocol).</li>
+                                <li class="project-step pl-0">Read the white paper, assess the team via LinkedIn, analyze tokenomics (supply, utility), and review community sentiment on Discord/Reddit.</li>
+                                <li class="project-step pl-0">Identify risks like regulatory issues or market trends using tools like TradingView.</li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold mb-3 text-gray-800">Submission:</h4>
+                            <p class="text-gray-600">A written document summarizing findings, with sections on strengths, weaknesses, and investment potential. Include screenshots and references.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden section-card">
+                    <div class="gradient-bg text-white p-6">
+                        <h3 class="text-2xl font-bold">Project 2: Airdrop Hunting Simulation</h3>
+                        <p class="text-blue-100 mt-2">Practice safe airdrop participation and documentation.</p>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-6">
+                            <h4 class="text-xl font-semibold mb-3 text-gray-800">Steps:</h4>
+                            <ol class="list-none pl-0 space-y-4">
+                                <li class="project-step pl-0">Use aggregators like Airdrops.io to find a low-risk airdrop (e.g., a bounty type).</li>
+                                <li class="project-step pl-0">Set up a dedicated wallet (e.g., Trust Wallet), complete tasks like social follows or simple transactions.</li>
+                                <li class="project-step pl-0">Track progress in a spreadsheet and note any red flags.</li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold mb-3 text-gray-800">Submission:</h4>
+                            <p class="text-gray-600">A step-by-step written report detailing the process, challenges, rewards claimed (if any), and lessons on scam avoidance.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden section-card">
+                    <div class="gradient-bg text-white p-6">
+                        <h3 class="text-2xl font-bold">Project 3: Comparative Tokenomics Study</h3>
+                        <p class="text-blue-100 mt-2">Compare projects to understand value drivers in web3.</p>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-6">
+                            <h4 class="text-xl font-semibold mb-3 text-gray-800">Steps:</h4>
+                            <ol class="list-none pl-0 space-y-4">
+                                <li class="project-step pl-0">Choose two similar projects (e.g., two Layer 2 solutions like Arbitrum and Optimism).</li>
+                                <li class="project-step pl-0">Analyze token distribution, utility, and past airdrops using official docs and analytics sites.</li>
+                                <li class="project-step pl-0">Discuss potential for future airdrops based on community activity.</li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold mb-3 text-gray-800">Submission:</h4>
+                            <p class="text-gray-600">A comparative written document with tables, charts, and conclusions on which project shows stronger fundamentals.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 bg-blue-50 border border-blue-200 rounded-xl p-6">
+                <h4 class="text-xl font-semibold mb-3 text-blue-800">Educational Note</h4>
+                <p class="text-blue-700">These projects can be adapted for classroom settings, with submissions reviewed for depth and originality. Always prioritize security and consult educators for guidance.</p>
+            </div>
+        </section>
+
+        <!-- Current Airdrops Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Current Available Airdrops in October 2025</h2>
+            <div class="bg-white rounded-xl shadow-md p-6 section-card">
+                <p class="mb-6">As of October 21, 2025, several verified airdrops are active or upcoming. Here's a curated list from dashboards and guides, focusing on legitimate ones with clear participation steps. Always verify via official channels to avoid scams.</p>
+                
+                <div class="table-container my-6">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Airdrop Name</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Network</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Task Type</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Deadline</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Potential Rewards</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Verification Link</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Aster (ASTER)</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Various</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Trading perpetuals</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Ongoing seasons</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">53.5% supply allocation</td>
+                                <td class="px-4 py-3 text-sm text-blue-500"><a href="https://aster.xyz" class="hover:underline">https://aster.xyz</a></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Meteora (MET)</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Solana</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Liquidity provision</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Oct 23</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">20% to stakeholders</td>
+                                <td class="px-4 py-3 text-sm text-blue-500"><a href="https://meteora.ag" class="hover:underline">https://meteora.ag</a></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Creditlink (CDL)</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">BNB Chain</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Token analysis challenge</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Oct 15+</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Up to 500 CDL</td>
+                                <td class="px-4 py-3 text-sm text-blue-500"><a href="https://creditlink.io" class="hover:underline">https://creditlink.io</a></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Dressdio (DRESS)</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Web3</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Social onboarding</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Oct 30</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">50 points/tokens</td>
+                                <td class="px-4 py-3 text-sm text-blue-500"><a href="https://dressdio.com" class="hover:underline">https://dressdio.com</a></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">ApeX (APEX)</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">DEX</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Trading campaign</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">Oct 20</td>
+                                <td class="px-4 py-3 text-sm text-gray-500">$10,000 APEX pool</td>
+                                <td class="px-4 py-3 text-sm text-blue-500"><a href="https://apex.exchange" class="hover:underline">https://apex.exchange</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <h3 class="text-xl font-semibold mt-8 mb-4 text-gray-800">Additional Opportunities</h3>
+                <ul class="list-disc pl-5 space-y-2">
+                    <li><span class="font-medium">Kindred Labs (Essence)</span>: AI-blockchain platform with waitlist quests and referrals. Ongoing to launch with multi-million airdrop. <a href="https://kindredlabs.ai" class="text-blue-500 hover:underline">https://kindredlabs.ai</a></li>
+                    <li><span class="font-medium">Celini (CELI)</span>: Luxury blockchain project with social tasks. Distribution October 25. <a href="https://celini.io" class="text-blue-500 hover:underline">https://celini.io</a></li>
+                    <li><span class="font-medium">OpenSea (SEA)</span>: NFT marketplace airdrop based on historical trading/holding. Unconfirmed deadline. <a href="https://opensea.io" class="text-blue-500 hover:underline">https://opensea.io</a></li>
+                    <li><span class="font-medium">Hyperliquid (HYPE)</span>: Layer 1 trading platform with ongoing trading/staking. 38.88% supply remaining. <a href="https://hyperliquid.xyz" class="text-blue-500 hover:underline">https://hyperliquid.xyz</a></li>
+                    <li><span class="font-medium">LayerZero S2 (ZRO)</span>: Interoperability protocol with bridge usage. 30% supply remaining. <a href="https://layerzero.network" class="text-blue-500 hover:underline">https://layerzero.network</a></li>
+                </ul>
+                
+                <div class="mt-6 p-4 bg-yellow-50 rounded-lg border-l-4 border-yellow-500">
+                    <h4 class="font-bold text-lg mb-2 text-yellow-800">From CryptoRank</h4>
+                    <p class="text-yellow-700">Additional potentials like Immutable (gaming/social tasks, deadline October 20) and GenLayer (social, October 20). X mentions highlight community-driven ones like Infinit Labs for yield+airdrops.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Risks and Warnings -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Risks, Warnings, and Balanced Perspectives</h2>
+            <div class="bg-white rounded-xl shadow-md p-6 section-card">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-red-50 border border-red-200 rounded-lg p-5">
+                        <h3 class="text-xl font-semibold mb-3 text-red-800 flex items-center">
+                            <i class="fas fa-exclamation-triangle mr-2"></i> Security Risks
+                        </h3>
+                        <p class="text-red-700">Scams are rampant: Avoid phishing by verifying sources; use 2FA and never share keys. Tax implications treat airdrops as income.</p>
+                    </div>
+                    
+                    <div class="bg-purple-50 border border-purple-200 rounded-lg p-5">
+                        <h3 class="text-xl font-semibold mb-3 text-purple-800 flex items-center">
+                            <i class="fas fa-balance-scale mr-2"></i> Ethical Considerations
+                        </h3>
+                        <p class="text-purple-700">Controversy surrounds farming's impact on ecosystems, with some projects favoring loyal users. Balance views: While profitable, it's volatile—bear markets reduce value.</p>
+                    </div>
+                </div>
+                
+                <div class="mt-6 p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+                    <h4 class="font-bold text-lg mb-2 text-blue-800">Research Counters Hype</h4>
+                    <p class="text-blue-700">Research counters hype; for instance, rug pulls like Froggy Coin highlight red flags. Regulatory shifts in 2025, like US-friendly policies, boost opportunities but increase scrutiny.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Citations -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Key Citations</h2>
+            <div class="bg-white rounded-xl shadow-md p-6 section-card">
+                <ul class="list-disc pl-5 space-y-2">
+                    <li><a href="https://www.bitdegree.org/crypto/tutorials/how-to-get-crypto-airdrops" class="text-blue-500 hover:underline">How to Get Crypto Airdrops: Tips and Best Practices</a></li>
+                    <li><a href="https://www.bankless.com/airdrop-hunter" class="text-blue-500 hover:underline">Bankless Airdrop Hunter | Hunt 150+ Crypto Airdrops</a></li>
+                    <li><a href="https://cryptoadventure.com/how-to-research-new-crypto-projects-before-investing/" class="text-blue-500 hover:underline">How to Research New Crypto Projects Before Investing</a></li>
+                    <li><a href="https://www.reddit.com/r/ethtrader/comments/184xr7a/a_beginners_guide_to_finding_airdrops/" class="text-blue-500 hover:underline">A beginner's guide to finding Airdrops : r/ethtrader</a></li>
+                    <li><a href="https://medium.com/predict/how-do-ai-crypto-projects-use-airdrops-to-build-strong-communities-b9a0cdf31e69" class="text-blue-500 hover:underline">How Do AI Crypto Projects Use Airdrops to Build Strong Communities?</a></li>
+                    <li><a href="https://www.gate.com/learn/course/airdrop-guide" class="text-blue-500 hover:underline">The Beginner's Guide to Blockchain-based Airdrops</a></li>
+                    <li><a href="https://www.futurelearn.com/info/courses/doing-business-in-web3/0/steps/346749" class="text-blue-500 hover:underline">Airdrops - FutureLearn</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <h3 class="text-xl font-bold">Crypto Research & Airdrop Hunting Guide</h3>
+                    <p class="text-gray-400 mt-2">Educational Resource • Updated October 2025</p>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-github text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-discord text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400">
+                <p>Disclaimer: This content is for educational purposes only. Always do your own research and consult with financial advisors before making investment decisions.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script to handle any interactive elements if needed
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add any interactive functionality here if needed
+            console.log('Crypto Research Guide loaded successfully');
+        });
+    </script>
+</body>
+</html>
